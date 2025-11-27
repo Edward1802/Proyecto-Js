@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/MainNumeros.js">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/MainNumeros.js" />
+              <option name="originalContent" value="class MainNumeros{&#10;    constructor() {&#10;        this.num= new Numeros();&#10;        document.getElementById(&quot;btnBuscar&quot;).addEventListener('click', () =&gt; {&#10;            this.calcular();&#10;        });&#10;    }&#10;&#10;    buscarMayor(){&#10;        let numero1= parseFloat(document.getElementById(&quot;num1&quot;).value)&#10;        let numero2= parseFloat(document.getElementById(&quot;num2&quot;).value)&#10;        let numero3= parseFloat(document.getElementById(&quot;num3&quot;).value)&#10;        if (isNaN(numero1) || isNaN(numero2) ||isNaN(numero3)|| numero1 &lt;= 0 || numero2 &lt;= 0||numero3&lt;=0) {&#10;            this.imprimir(&quot;Error: Ingrese valores positivos válidos.&quot;);&#10;        }&#10;        this.num.asignarDatos(numero1,numero2,numero3);&#10;        let mayor= this.num.buscarNumMayor();&#10;        this.mostrarDatos(mayor);&#10;    }&#10;&#10;    mostrarDatos(mayor){&#10;        const datos= document.getElementById(&quot;resultado&quot;);&#10;        datos.textContent= &quot;El numero mayor es: &quot;+ mayor;&#10;&#10;    }&#10;}const app= new MainNumeros();" />
+              <option name="updatedContent" value="class MainNumeros{&#10;    constructor() {&#10;        this.num= new Numeros();&#10;        document.getElementById(&quot;btnBuscar&quot;).addEventListener('click', () =&gt; {&#10;            this.buscarMayor();&#10;        });&#10;    }&#10;&#10;    buscarMayor(){&#10;        let numero1= parseFloat(document.getElementById(&quot;num1&quot;).value);&#10;        let numero2= parseFloat(document.getElementById(&quot;num2&quot;).value);&#10;        let numero3= parseFloat(document.getElementById(&quot;num3&quot;).value);&#10;&#10;        if (isNaN(numero1) || isNaN(numero2) || isNaN(numero3) || numero1 &lt;= 0 || numero2 &lt;= 0 || numero3 &lt;= 0) {&#10;            this.mostrarDatos(&quot;Error: Ingrese valores positivos válidos.&quot;);&#10;            return;&#10;        }&#10;&#10;        this.num.asignarDatos(numero1,numero2,numero3);&#10;        let mayor= this.num.buscarNumMayor();&#10;        this.mostrarDatos(mayor);&#10;    }&#10;&#10;    mostrarDatos(mayor){&#10;        const datos= document.getElementById(&quot;resultado&quot;);&#10;        if (typeof mayor === 'string') {&#10;            datos.textContent = mayor; // mensaje de error u otro texto&#10;            return;&#10;        }&#10;        datos.textContent= &quot;El numero mayor es: &quot;+ mayor;&#10;&#10;    }&#10;}&#10;const app= new MainNumeros();" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,101 @@
+:root{
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --primary: #6c5bcc;
+  --muted: #6b7280;
+  --accent: #ffb86b;
+}
+
+*{box-sizing: border-box}
+body{
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: #222;
+  padding: 24px;
+}
+
+.wrapper{
+  max-width: 920px;
+  margin: 0 auto;
+  display: block;
+}
+
+.section{
+  background: var(--card);
+  padding: 18px 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(30,40,60,0.06);
+  margin-bottom: 20px;
+}
+
+h2{
+  margin: 0 0 12px 0;
+  font-size: 1.15rem;
+  color: var(--primary);
+}
+
+label{
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+input[type="number"]{
+  display: inline-block;
+  width: 220px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d8e0ea;
+  background: #fbfdff;
+  margin-bottom: 12px;
+}
+
+button{
+  background: var(--primary);
+  color: white;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s ease, transform .05s ease;
+}
+button:hover{background:#1b63d6}
+button:active{transform: translateY(1px)}
+
+p .result{
+  margin-top: 12px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+#resultado, #resultadoDist{
+  font-weight:700;
+  color: var(--primary);
+}
+
+#resultadoImpuestos{
+  background: #f8fbff;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #e6eefc;
+}
+
+#resultadoImpuestos p{
+  margin: 6px 0;
+  color: #21324a;
+}
+
+#resultadoImpuestos p span{font-weight:700; color: var(--primary)}
+
+hr{border: 0; height: 1px; background: transparent; margin: 18px 0}
+
+@media (max-width: 640px){
+  input[type="number"]{width: 100%;}
+  .wrapper{padding: 12px}
+  .section{padding: 14px}
+}
+
